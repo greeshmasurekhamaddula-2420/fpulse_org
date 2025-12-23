@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veridex AI | Truth Engine</title>
+    <!-- Google Fonts: Outfit for a modern, tech feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <div class="glass-container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h1>Veridex <span>AI</span></h1>
+            </div>
+            <p class="subtitle">Verify News • Image • Video • URL</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <textarea id="newsInput" placeholder="Paste news content, headlines, or a URL to verify..."></textarea>
+                <div class="input-focus-border"></div>
+            </div>
+
+            <button onclick="checkNews()" id="checkBtn">
+                <span class="btn-text">Check Authenticity</span>
+                <span class="btn-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></span>
+            </button>
+
+            <div id="result" class="result-container hidden">
+                <!-- Results injected here -->
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Gemini AI & Google Fact Check</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
